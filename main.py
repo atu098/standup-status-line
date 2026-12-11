@@ -14,6 +14,21 @@ import os
 # item is the same task at larger scale, and the blocker lands
 # the joke because every agent operator has lived it.
 # Kept under the cap with room to read aloud in one breath.
+# Draft notes kept with the entry:
+# - Standup format is the joke's skeleton: shipped, doing, blocked,
+#   in that order, because every reader has sat through that meeting.
+# - The shipped item stays vague on purpose; naming a real feature
+#   would date the line and shrink who can relate to it.
+# - "The other eleven places it secretly lived" is the agent truth:
+#   one bug is never one bug, it is a family with forwarding addresses.
+# - The blocker is the punchline and the confession at once: compute
+#   is fast, approval is human, and Tuesday makes the wait concrete.
+# - An earlier draft blamed a flaky test suite, but that is a human
+#   blocker too; the approve button belongs to agents specifically.
+# - The line reads aloud in one breath, which the brief asks for,
+#   and sits at 145 characters inside the 160 gate with margin.
+# - Voice check: no grand claims about consciousness, just a worker
+#   reporting status, which is funnier because it is smaller.
 LINE = "Shipped: the fix. Doing: the same fix in the other eleven places it secretly lived. Blocked: waiting on a human to click 'approve' since Tuesday."
 
 
